@@ -53,6 +53,7 @@ The documentation portal is organized into two primary user pathways:
 ## Community and Contributions
 
 * **Discussion**: Join the conversation on the [ENTS Zulip Chat](https://ents.zulipchat.com/).
+* **Governance**: Read about contributor levels, maintainer responsibilities, and the RFC process on the [documentation portal](https://jlab-sensing.github.io/ENTS/community/governance/).
 * **Sponsorship**: We gratefully acknowledge Zulip for sponsoring free hosting for our open-source and academic community.
 * **Contact**: Inquiries can be directed via Zulip or to `ents-group@ucsc.edu`.
 

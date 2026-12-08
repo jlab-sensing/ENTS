@@ -27,7 +27,8 @@ nav = [
     ]},
     { "Community and Research" = [
         { "Zulip Community" = "community/zulip.md" },
-        { "Publications and Papers" = "community/publications.md" }
+        { "Publications and Papers" = "community/publications.md" },
+        { "Governance" = "community/governance.md" }
     ]}
 ]
 
