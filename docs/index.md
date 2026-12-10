@@ -146,6 +146,7 @@ For full abstracts and BibTeX citations, refer to the [Publications](community/p
 ENTS is an open-source collaboration developed by the [jLab in Smart Sensing](https://sensors.soe.ucsc.edu/) at the University of California, Santa Cruz.
 
 * **Discussion and Chat**: Join the conversation on the [ENTS Zulip Chat](https://ents.zulipchat.com/).
+* **Public Forum**: Browse agendas, meeting minutes, and recordings in the [Public Forum](community/forum/index.md).
 * **Project Governance**: Learn how to get involved, contributor levels, and the RFC process in the [Governance](community/governance.md) guide.
 * **Source Repositories**: Browse all ecosystem repositories in the [Repository Directory](developers/repositories.md).
 
