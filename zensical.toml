@@ -28,7 +28,8 @@ nav = [
     { "Community and Research" = [
         { "Zulip Community" = "community/zulip.md" },
         { "Publications and Papers" = "community/publications.md" },
-        { "Governance" = "community/governance.md" }
+        { "Governance" = "community/governance.md" },
+        { "Public Forum" = ["community/forum/index.md"] }
     ]}
 ]
 
@@ -51,3 +52,7 @@ features = [
 [project.extra]
 zulip_url = "https://ents.zulipchat.com/"
 dirtviz_live_url = "https://dirtviz.jlab.ucsc.edu/"
+
+[project.plugins.blog]
+blog_dir = "community/forum"
+blog_toc = true
