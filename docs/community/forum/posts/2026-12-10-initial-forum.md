@@ -7,7 +7,8 @@ categories:
 
 # Initial Public Forum
 
-[Transcript and Recording](https://drive.google.com/drive/folders/1-eA2aJCSngpq_KuRWzXJLdGi7FgqEL_O?usp=drive_link)
+[Transcript](https://docs.google.com/document/d/1PYv-3LWeD-qpt_A4HMpKeeKqz_c9CnaNRK-H1MbwdwE/edit?usp=sharing)
+[Recording](https://drive.google.com/file/d/1NuQkd-QCKYIaKLszogPIRWagj_OTa80L/view?usp=sharing)
 
 ## Agenda
 
