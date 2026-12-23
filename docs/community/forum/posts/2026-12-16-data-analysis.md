@@ -1,10 +1,11 @@
-
 ---
 date: 2026-12-16
 slug: data-analysis
 categories:
   - Meeting Minutes
 ---
+
+# Discussion on data analysis
 
 *Forgot to turn on recording for this week.
 
