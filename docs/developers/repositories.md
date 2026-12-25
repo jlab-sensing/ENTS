@@ -1,6 +1,19 @@
 # Repository Directory and Source Map
 
-This document catalogues all repositories in the ENTS ecosystem, detailing their primary languages, roles within the platform, and direct links to their canonical Markdown documentation.
+## Featured repositories
+
+### Website
+
+* [ENTS-backend](https://github.com/jlab-sensing/ENTS-backend) stores sensor readings and displays them in the DirtViz dashboard.
+
+### Firmware
+
+* [ENTS-node-firmware](https://github.com/jlab-sensing/ENTS-node-firmware) contains the current firmware for ENTS sensor nodes.
+* [ENTS-tock](https://github.com/jlab-sensing/ENTS-tock) contains the sensing applications for the next generation of nodes running Tock OS.
+
+### Hardware
+
+* [ENTS-node-hardware](https://github.com/jlab-sensing/ENTS-node-hardware) contains the board schematics, PCB layouts, and bill of materials.
 
 ---
 
@@ -14,15 +27,15 @@ The links below currently point directly to canonical Markdown files (`README.md
 
 | Subsystem | Repository | Primary Language | Canonical Documentation Link | Future Docs Roadmap |
 | :--- | :--- | :--- | :--- | :--- |
-| **Web Visualization** | [jlab-sensing/DirtViz](https://github.com/jlab-sensing/DirtViz) | JavaScript / React | [DirtViz Development Guide](https://github.com/jlab-sensing/DirtViz/blob/main/docs/development.md) | Sphinx/OpenAPI docs |
-| **Backend API** | [jlab-sensing/DirtViz](https://github.com/jlab-sensing/DirtViz) | Python / Flask | [Backend Architecture README](https://github.com/jlab-sensing/DirtViz/blob/main/backend/README.md) | REST API reference |
-| **Firmware: Production Bare Metal** | [jlab-sensing/soil-power-sensor-firmware](https://github.com/jlab-sensing/soil-power-sensor-firmware) | C / PlatformIO | [Firmware Developer Guide](https://github.com/jlab-sensing/soil-power-sensor-firmware/blob/main/README.md) | Hosted Doxygen site |
-| **Firmware: Calibration Specs** | [jlab-sensing/soil-power-sensor-firmware](https://github.com/jlab-sensing/soil-power-sensor-firmware) | Markdown | [Sensor Measurements Spec](https://github.com/jlab-sensing/soil-power-sensor-firmware/blob/main/docs/sensor_measurements.md) | Sphinx Tech Note |
+| **Web Visualization** | [jlab-sensing/ENTS-backend](https://github.com/jlab-sensing/ENTS-backend) | JavaScript / React | [DirtViz Development Guide](https://github.com/jlab-sensing/ENTS-backend/blob/main/docs/development.md) | Sphinx/OpenAPI docs |
+| **Backend API** | [jlab-sensing/ENTS-backend](https://github.com/jlab-sensing/ENTS-backend) | Python / Flask | [Backend Architecture README](https://github.com/jlab-sensing/ENTS-backend/blob/main/backend/README.md) | REST API reference |
+| **Firmware: Production Bare Metal** | [jlab-sensing/ENTS-node-firmware](https://github.com/jlab-sensing/ENTS-node-firmware) | C / PlatformIO | [Firmware Developer Guide](https://github.com/jlab-sensing/ENTS-node-firmware/blob/main/README.md) | Hosted Doxygen site |
+| **Firmware: Calibration Specs** | [jlab-sensing/ENTS-node-firmware](https://github.com/jlab-sensing/ENTS-node-firmware) | Markdown | [Sensor Measurements Spec](https://github.com/jlab-sensing/ENTS-node-firmware/blob/main/docs/sensor_measurements.md) | Sphinx Tech Note |
 | **Firmware: TockOS Kernel (Future)** | [jlab-sensing/tock](https://github.com/jlab-sensing/tock) | Rust | [wm1110dev Board Documentation](https://github.com/jlab-sensing/tock/blob/master/boards/wm1110dev/README.md) | Rustdoc / Tock Book |
 | **Firmware: TockOS Apps (Future)** | [jlab-sensing/ENTS-tock](https://github.com/jlab-sensing/ENTS-tock) | C | [ENTS-tock Userspace README](https://github.com/jlab-sensing/ENTS-tock/blob/main/README.md) | Tock Userspace Guide |
 | **Firmware: TockOS Runtime (Future)** | [jlab-sensing/libtock-c](https://github.com/jlab-sensing/libtock-c) | C | [libtock-c README](https://github.com/jlab-sensing/libtock-c/blob/master/README.md) | libtock-c C API Docs |
 | **Firmware: TockOS Tooling (Future)** | [jlab-sensing/tockloader](https://github.com/jlab-sensing/tockloader) | Python | [tockloader README](https://github.com/jlab-sensing/tockloader/blob/master/README.md) | CLI Manual |
-| **Hardware PCB Design** | [jlab-sensing/soil_power_sensor](https://github.com/jlab-sensing/soil_power_sensor) | EagleCAD | [Hardware README and Assembly](https://github.com/jlab-sensing/soil_power_sensor/blob/main/README.md) | Interactive BOM / Schematics |
+| **Hardware PCB Design** | [jlab-sensing/ENTS-node-hardware](https://github.com/jlab-sensing/ENTS-node-hardware) | EagleCAD | [Hardware README and Assembly](https://github.com/jlab-sensing/ENTS-node-hardware/blob/main/README.md) | Interactive BOM / Schematics |
 | **Enclosures** | [jlab-sensing/ENTS-enclosure](https://github.com/jlab-sensing/ENTS-enclosure) | CAD / STL | [Enclosure README](https://github.com/jlab-sensing/ENTS-enclosure/blob/main/README.md) | 3D Printing & Assembly Guides |
 
 ---
